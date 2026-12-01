@@ -1,0 +1,1 @@
+JavaScript: the only language where [] + [] is an empty string, [] + {} is an object, and somehow both are your fault.
